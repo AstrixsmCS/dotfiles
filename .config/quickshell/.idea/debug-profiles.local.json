@@ -1,0 +1,10 @@
+{
+  "debug-profiles": [
+    {
+      "id": "4bb06d98-3ae0-42c6-9059-394be17f52a5",
+      "type": "lldb",
+      "name": "/usr/bin/lldb",
+      "executable": "/usr/bin/lldb"
+    }
+  ]
+}
